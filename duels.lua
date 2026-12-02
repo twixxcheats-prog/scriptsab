@@ -1,2 +1,2 @@
 loadstring(game:HttpGet("https://pastefy.app/OR95A27D/raw"))()
-loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/ee2ac2/Lhc_h63GR6JvXB0S"))()
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/1dce520875131c008bf0e5fd17e4d080.lua"))()
